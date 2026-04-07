@@ -1,0 +1,15 @@
+[project]
+name = "package-damage-detector"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "fiftyone>=1.14.0",
+    "minio>=7.2.15",
+    "ultralytics>=8.4.33",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
